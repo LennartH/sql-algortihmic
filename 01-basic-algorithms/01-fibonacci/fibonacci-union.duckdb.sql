@@ -21,5 +21,4 @@ WITH RECURSIVE
 
 SELECT value
 FROM fibonacci
-WHERE counter = 10
-;
+WHERE counter = 10;
