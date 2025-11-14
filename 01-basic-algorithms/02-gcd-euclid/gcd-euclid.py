@@ -24,7 +24,7 @@ def gcd_of(numbers: Iterable[int]) -> int:
 
 if __name__ == '__main__':
     examples = [
-        (48, 18, 24),
+        (48, 18, 15),
         (100, 25),
         (17, 13),
         (0, 5),
