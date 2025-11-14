@@ -81,3 +81,11 @@ run-duckdb sql-file-path *flags:
         echo "duckdb $options -f '{{sql-file-path}}'" >&2
         duckdb $options -f '{{sql-file-path}}'
     fi
+
+
+[group('🐍 Python')]
+run-python python-file-path *flags:
+    #!/usr/bin/env bash
+    set -euo pipefail
+
+    uv run {{flags}} '{{python-file-path}}'

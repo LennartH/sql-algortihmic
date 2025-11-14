@@ -6,7 +6,7 @@ WITH RECURSIVE
         SELECT 1 as counter <--------------------> counts = [1]
         UNION ALL
         SELECT counter + 1 as counter <-----+ +--> while len(counts) < 10:
-        FROM counting_cte                   +-|------> counts.append(counts[-1] + 1)
+        FROM counting_cte                   +-|-->     counts.append(counts[-1] + 1)
         WHERE counter < 10 <------------------+
     )                                          +-> return counts
                                                |
