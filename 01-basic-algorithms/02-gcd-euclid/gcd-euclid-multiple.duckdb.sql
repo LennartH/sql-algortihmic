@@ -1,9 +1,5 @@
 WITH RECURSIVE
     numbers(index, value) AS (
-        -- VALUES
-        --     (1, 48),
-        --     (2, 18),
-        --     (3, 15),
         VALUES
             (1, 14),
             (2, 28),
@@ -34,7 +30,8 @@ WITH RECURSIVE
         WHERE remainder != 0
     )
 
--- SELECT a, b, gcd
 FROM numbers_gcd
--- WHERE remainder = 0
+SELECT 
+    (FROM numbers SELECT list(value ORDER BY index)) as numbers,
+    max_by(gcd, index) as gcd,
 ;
